@@ -1,0 +1,10 @@
+numpy>=2.0
+xarray>=2025.1
+zarr>=3.0
+h5netcdf>=1.4
+cftime>=1.6
+requests>=2.31
+# For the notebook
+matplotlib>=3.8
+fsspec>=2024.1
+s3fs>=2024.1

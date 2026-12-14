@@ -1,0 +1,283 @@
+{
+  "attributes": {
+    "title": "NEX-GDDP-CMIP6 Time-Series Zarr: ACCESS-CM2 ssp245 tasmax (monthly means)",
+    "summary": "Time-series-optimized (chunked along time) copy of NASA NEX-GDDP-CMIP6 v2.0. Values are identical to the source NetCDF files.",
+    "source": "NASA NEX-GDDP-CMIP6 v2.0, https://nex-gddp-cmip6.s3.us-west-2.amazonaws.com/NEX-GDDP-CMIP6/ACCESS-CM2/ssp245/",
+    "source_member": "r1i1p1f1",
+    "source_grid": "gn",
+    "model": "ACCESS-CM2",
+    "scenario": "ssp245",
+    "variable": "tasmax",
+    "years": "2041-2045",
+    "missing_source_years": [],
+    "bbox_lat_lon": [
+      45.0,
+      50.0,
+      -125.0,
+      -120.0
+    ],
+    "license": "CC0-1.0 (as the source dataset)",
+    "citation": "Thrasher, B., Wang, W., Michaelis, A. et al. NASA Global Daily Downscaled Projections, CMIP6. Sci Data 9, 262 (2022). https://doi.org/10.1038/s41597-022-01393-4",
+    "disclaimer": "Derived copy produced by Radbridge Incorporated. Not produced or endorsed by NASA. Provided as is, without warranty.",
+    "history": "2026-12-14T22:48Z rechunked by build_store.py",
+    "Conventions": "CF-1.8",
+    "source_global_attributes": {
+      "activity": "NEX-GDDP-CMIP6",
+      "Conventions": "CF-1.7",
+      "frequency": "day",
+      "institution": "NASA Earth Exchange, NASA Ames Research Center, Moffett Field, CA 94035",
+      "variant_label": "r1i1p1f1",
+      "product": "output",
+      "realm": "atmos",
+      "source": "BCSD",
+      "scenario": "ssp245",
+      "references": "BCSD method: Thrasher et al., 2012, Hydrol. Earth Syst. Sci.,16, 3309-3314. Ref period obs: latest version of the Princeton Global Meteorological Forcings (http://hydrology.princeton.edu/data.php), based on Sheffield et al., 2006, J. Climate, 19 (13), 3088-3111.",
+      "version": "2.0",
+      "title": "ACCESS-CM2, r1i1p1f1, ssp245, global downscaled CMIP6 climate projection data",
+      "resolution_id": "0.25 degree",
+      "external_variables": "areacella",
+      "cmip6_source_id": "ACCESS-CM2",
+      "cmip6_institution_id": "CSIRO-ARCCSS",
+      "cmip6_license": "CC-BY-SA 4.0",
+      "contact": "Dr. Bridget Thrasher: bridget@climateanalyticsgroup.org, Dr. Ian Brosnan: ian.g.brosnan@nasa.gov",
+      "creation_date": "Sat Nov 16 13:32:58 PST 2024",
+      "disclaimer": "These data are considered provisional and subject to change. They are provided as is without any warranty of any kind, either express or implied, arising by law or otherwise, including but not limited to warranties of completeness, non-infringement, accuracy, merchantability, or fitness for a particular purpose. The user assumes all risk associated with the use of, or inability to use, these data.",
+      "tracking_id": "65a72b67-86fd-4982-bd90-03680d489558"
+    }
+  },
+  "zarr_format": 3,
+  "consolidated_metadata": {
+    "kind": "inline",
+    "must_understand": false,
+    "metadata": {
+      "lat": {
+        "shape": [
+          20
+        ],
+        "data_type": "float64",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              20
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0.0,
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "units": "degrees_north",
+          "long_name": "Latitude"
+        },
+        "dimension_names": [
+          "lat"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "lon": {
+        "shape": [
+          20
+        ],
+        "data_type": "float64",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              20
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0.0,
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "units": "degrees_east",
+          "long_name": "Longitude"
+        },
+        "dimension_names": [
+          "lon"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "tasmax": {
+        "shape": [
+          60,
+          20,
+          20
+        ],
+        "data_type": "float32",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              60,
+              20,
+              20
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": "NaN",
+        "codecs": [
+          {
+            "name": "sharding_indexed",
+            "configuration": {
+              "chunk_shape": [
+                60,
+                10,
+                10
+              ],
+              "codecs": [
+                {
+                  "name": "bytes",
+                  "configuration": {
+                    "endian": "little"
+                  }
+                },
+                {
+                  "name": "blosc",
+                  "configuration": {
+                    "typesize": 4,
+                    "cname": "zstd",
+                    "clevel": 5,
+                    "shuffle": "shuffle",
+                    "blocksize": 0
+                  }
+                }
+              ],
+              "index_codecs": [
+                {
+                  "name": "bytes",
+                  "configuration": {
+                    "endian": "little"
+                  }
+                },
+                {
+                  "name": "crc32c"
+                }
+              ],
+              "index_location": "end"
+            }
+          }
+        ],
+        "attributes": {
+          "time": 69762.5,
+          "standard_name": "air_temperature",
+          "long_name": "Daily Maximum Near-Surface Air Temperature",
+          "units": "K",
+          "comment": "maximum near-surface (usually, 2 meter) air temperature (add cell_method attribute 'time: max')",
+          "cell_methods": "time: mean (monthly mean of daily values)",
+          "cell_measures": "area: areacella",
+          "history": "2019-11-08T10:41:57Z altered by CMOR: Treated scalar dimension: 'height'. 2019-11-08T10:41:57Z altered by CMOR: replaced missing value flag (-1.07374e+09) with standard missing value (1e+20)."
+        },
+        "dimension_names": [
+          "time",
+          "lat",
+          "lon"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "time": {
+        "shape": [
+          60
+        ],
+        "data_type": "float64",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              60
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0.0,
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "axis": "T",
+          "calendar": "proleptic_gregorian",
+          "units": "days since 1850-01-01",
+          "long_name": "time",
+          "standard_name": "time",
+          "note": "Start of each month"
+        },
+        "dimension_names": [
+          "time"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      }
+    }
+  },
+  "node_type": "group"
+}

@@ -1,0 +1,85 @@
+{
+  "shape": [
+    1826,
+    20,
+    20
+  ],
+  "data_type": "float32",
+  "chunk_grid": {
+    "name": "regular",
+    "configuration": {
+      "chunk_shape": [
+        3653,
+        20,
+        20
+      ]
+    }
+  },
+  "chunk_key_encoding": {
+    "name": "default",
+    "configuration": {
+      "separator": "/"
+    }
+  },
+  "fill_value": "NaN",
+  "codecs": [
+    {
+      "name": "sharding_indexed",
+      "configuration": {
+        "chunk_shape": [
+          3653,
+          5,
+          5
+        ],
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "blosc",
+            "configuration": {
+              "typesize": 4,
+              "cname": "zstd",
+              "clevel": 5,
+              "shuffle": "shuffle",
+              "blocksize": 0
+            }
+          }
+        ],
+        "index_codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "crc32c"
+          }
+        ],
+        "index_location": "end"
+      }
+    }
+  ],
+  "attributes": {
+    "time": 69762.5,
+    "standard_name": "air_temperature",
+    "long_name": "Daily Maximum Near-Surface Air Temperature",
+    "units": "K",
+    "comment": "maximum near-surface (usually, 2 meter) air temperature (add cell_method attribute 'time: max')",
+    "cell_methods": "area: mean time: maximum",
+    "cell_measures": "area: areacella",
+    "history": "2019-11-08T10:41:57Z altered by CMOR: Treated scalar dimension: 'height'. 2019-11-08T10:41:57Z altered by CMOR: replaced missing value flag (-1.07374e+09) with standard missing value (1e+20)."
+  },
+  "dimension_names": [
+    "time",
+    "lat",
+    "lon"
+  ],
+  "zarr_format": 3,
+  "node_type": "array",
+  "storage_transformers": []
+}
